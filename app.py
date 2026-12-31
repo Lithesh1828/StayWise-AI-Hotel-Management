@@ -19,6 +19,10 @@ st.set_page_config(
     initial_sidebar_state="expanded"
 )
 
+from theme import apply_global_theme
+
+apply_global_theme()
+
 
 # ============================================================
 # 2. PROFESSIONAL THEME
